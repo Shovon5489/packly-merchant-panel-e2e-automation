@@ -1,0 +1,48 @@
+{
+  "name": "packly-marchant-panel-e2e-full-flow-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node server.js",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:signup": "playwright test tests/auth/01-signup.spec.js",
+    "test:signup:headed": "playwright test tests/auth/01-signup.spec.js --headed",
+    "test:login": "playwright test tests/auth/02-login.spec.js",
+    "test:login:headed": "playwright test tests/auth/02-login.spec.js --headed",
+    "test:forgot-password": "playwright test tests/auth/03-forgot-password.spec.js",
+    "test:forgot-password:headed": "playwright test tests/auth/03-forgot-password.spec.js --headed",
+    "test:profile": "playwright test tests/auth/04-profile.spec.js",
+    "test:profile:headed": "playwright test tests/auth/04-profile.spec.js --headed",
+    "test:add-product": "playwright test tests/products/04-add-single-product.spec.js",
+    "test:add-product:headed": "playwright test tests/products/04-add-single-product.spec.js --headed",
+    "test:verify-product": "playwright test tests/products/05-verify-product-list.spec.js",
+    "test:verify-product:headed": "playwright test tests/products/05-verify-product-list.spec.js --headed",
+    "test:add-variant": "playwright test tests/products/06-add-variant-product.spec.js",
+    "test:add-variant:headed": "playwright test tests/products/06-add-variant-product.spec.js --headed",
+    "test:create-unit-attribute-variant": "playwright test tests/products/07-create-unit-attribute-variant.spec.js",
+    "test:create-unit-attribute-variant:headed": "playwright test tests/products/07-create-unit-attribute-variant.spec.js --headed",
+    "test:pos-sale": "playwright test tests/pos/09-pos-sale-calculation.spec.js",
+    "test:pos-sale:headed": "playwright test tests/pos/09-pos-sale-calculation.spec.js --headed",
+    "test:purchase": "playwright test tests/purchase/10-purchase-calculation-and-payment.spec.js",
+    "test:purchase:headed": "playwright test tests/purchase/10-purchase-calculation-and-payment.spec.js --headed",
+    "test:stock-sale": "playwright test tests/stock/11-stock-sale-verification.spec.js",
+    "test:stock-sale:headed": "playwright test tests/stock/11-stock-sale-verification.spec.js --headed",
+    "test:supplier-purchase": "playwright test tests/purchase/12-supplier-purchase-due-settlement.spec.js",
+    "test:supplier-purchase:headed": "playwright test tests/purchase/12-supplier-purchase-due-settlement.spec.js --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "dotenv": "^18.0.10"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
